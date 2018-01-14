@@ -88,3 +88,9 @@ $ bundle exec rails new -f -B -d mysql --skip-turbolinks --skip-test .
 ```
 $ bundle install
 ```
+
+
+```
+$ bundle exec rails -v # Rails 5.2.0.beta2 となればOKです！
+$ ruby -v # 2.5.0となればOKです！
+```
