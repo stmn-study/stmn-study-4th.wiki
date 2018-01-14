@@ -44,6 +44,8 @@ $ rbenv exec gem install bundler
 プロジェクト内で使うGemのパッケージ管理ツール。
 Bundlerを利用することで，アプリケーション単位でgemを管理できます。
 
+
+# プロジェクトの作成
 今回のプロジェクト用のディレクトリをつくります。
 
 ```
@@ -56,8 +58,10 @@ $ rbenv local 2.5.0
 $ ruby -v             # 2.5.0 となっていればOK
 ```
 
+カレントディレクトリにGemfileを作成します。
+
 ```
-$ rbenv exec bundle init  # Gemfileが作成される
+$ rbenv exec bundle init
 ```
 
 Gemfileを編集します。
@@ -71,12 +75,14 @@ git_source(:github) {|repo_name| "https://github.com/#{repo_name}" }
 gem 'rails', '5.2.0.beta2'  # 5.2.0.beta2を指定します
 ```
 
+install先をvendor/bundle以下に指定します。
 ```
 $ rbenv exec bundle install --path vendor/bundle --jobs=4
 ```
 
 ```
 $ bundle exec rails new -f -B -d mysql --skip-turbolinks --skip-test .
+# bundle exec rails new -hでオプションの確認ができます。
 ```
 
 ```
