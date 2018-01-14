@@ -81,7 +81,7 @@ $ rbenv exec bundle install --path vendor/bundle --jobs=4
 ```
 
 ```
-$ bundle exec rails new -f -B -d mysql --skip-turbolinks --skip-test .
+$ bundle exec rails new -f -B --skip-turbolinks --skip-test .
 # bundle exec rails new -hでオプションの確認ができます。
 ```
 
