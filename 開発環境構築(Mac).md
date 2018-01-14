@@ -30,13 +30,11 @@ $ source ~/.bash_profile    # 変更が反映される
 ## rubyをインストール
 ```
 $ rbenv install 2.5.0
-$ rbenv local 2.5.0
-$ ruby -v          # 2.5.0 となっていればOK
 ```
 
 # bundlerのインストール
 ```
-$ gem install bundler
+$ rbenv exec gem install bundler
 ```
 > RubyGemsは、Ruby言語用のパッケージ管理システムであり、Rubyのプログラムと（"gem" と呼ばれる）ライブラリの配布用標準フォーマットを提供している。
 > gemを容易に管理でき、gemを配布するサーバの機能も持つ。
@@ -45,3 +43,42 @@ $ gem install bundler
 #### bundlerとは？
 プロジェクト内で使うGemのパッケージ管理ツール。
 Bundlerを利用することで，アプリケーション単位でgemを管理できます。
+
+今回のプロジェクト用のディレクトリをつくります。
+
+```
+$ mkdir stmn-study && cd stmn-study
+```
+
+Rubyのバージョンを指定します
+```
+$ rbenv local 2.5.0
+$ ruby -v             # 2.5.0 となっていればOK
+```
+
+```
+$ rbenv exec bundle init  # Gemfileが作成される
+```
+
+Gemfileを編集します。
+```
+# frozen_string_literal: true
+
+source "https://rubygems.org"
+
+git_source(:github) {|repo_name| "https://github.com/#{repo_name}" }
+
+gem 'rails', '5.2.0.beta2'  # 5.2.0.beta2を指定します
+```
+
+```
+$ rbenv exec bundle install --path vendor/bundle --jobs=4
+```
+
+```
+$ bundle exec rails new -f -B -d mysql --skip-turbolinks --skip-test .
+```
+
+```
+$ bundle install
+```
