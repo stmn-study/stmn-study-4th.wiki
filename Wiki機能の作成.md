@@ -74,7 +74,6 @@ end
 http://localhost:3000/rails/info/routes にアクセスするとルーティング情報が確認できます。
 この後の開発でも頻繁に確認するので別タブで開いておくと便利です。
 
-![routes_ _ _schema_rb_-_stmn-study-1th-test-1_-____git_stmn-study-1th-test-1_](https://user-images.githubusercontent.com/20185117/31574925-7e2f2d02-b115-11e7-907b-88bfebaeccd5.png)
 
 
 ### コントローラの追加
