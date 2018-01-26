@@ -96,5 +96,4 @@ app/views/articles/show.html.erb
 
 http://localhost:3000/articles にアクセスして下さい。
 
-以下のような画面が出れば成功です。
 自由に記事を作ってみて下さい。
