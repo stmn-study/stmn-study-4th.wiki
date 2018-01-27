@@ -17,7 +17,7 @@ Article(記事)のモデル、コントローラー、ビューを作ってい�
 以下は、これらの作業をまとめて行ないアプリケーションの雛形となる部分をより簡単に作成できるようにしたScaffoldと呼ばれる機能です。
 
 ```
-$ rails generate scaffold article title:string body:text
+$ bundle exec rails generate scaffold article title:string body:text
 ```
 
 上記のコマンドを簡単に説明すると、以下の5つのことが起こっています。
