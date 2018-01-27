@@ -62,3 +62,6 @@ https://railsguides.jp/active_storage_overview.html#has-one-attached
 
 ## ドラッグアンドドロップ
 https://github.com/Rovak/InlineAttachment
+
+## Bootstrap
+https://github.com/twbs/bootstrap-rubygem
